@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV — Malak El Amri</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="actions no-print">
+    <button type="button" id="imprimer">Imprimer / Enregistrer en PDF</button>
+  </div>
+
+  <div class="cv">
+
+    <!-- En-tête : photo, nom et contact -->
+    <header class="entete">
+      <img class="photo" src="photo.jpg" alt="Photo de Malak El Amri">
+      <div>
+        <h1>Malak El Amri</h1>
+        <p class="titre">Étudiante en 1re année de DUT Ingénierie Logicielle et Cybersécurité</p>
+        <ul class="contact">
+          <li>Nador, Maroc</li>
+          <li><a href="tel:+212606963810">+212 6 06 96 38 10</a></li>
+          <li>
+            <a id="email" href="mailto:malak.elamri.estn26@ump.ac.ma">malak.elamri.estn26@ump.ac.ma</a>
+            <button type="button" id="copier" class="no-print">Copier</button>
+          </li>
+          <li><a href="https://linkedin.com/in/malak-el-amri">linkedin.com/in/malak-el-amri</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="colonnes">
+
+      <!-- Colonne principale -->
+      <main>
+        <section>
+          <h2>Profil</h2>
+          <p>Étudiante à l'École Supérieure de Technologie de Nador, je m'intéresse au développement web, à l'algorithmique et à la sécurité des réseaux. Curieuse et rigoureuse, je développe mes compétences à travers des travaux pratiques et des projets d'équipe gérés avec Git.</p>
+        </section>
+
+        <section>
+          <h2>Formation</h2>
+          <article>
+            <div class="ligne">
+              <h3>DUT Ingénierie Logicielle et Cybersécurité</h3>
+              <span class="date">2026 – 2028</span>
+            </div>
+            <p class="lieu">École Supérieure de Technologie de Nador (UMP)</p>
+            <p>Algorithmique, programmation Java, développement web, réseaux informatiques, bases de données et initiation à la cybersécurité.</p>
+          </article>
+          <article>
+            <div class="ligne">
+              <h3>Baccalauréat Sciences Expérimentales, option Sciences Physiques</h3>
+              <span class="date">2025 – 2026</span>
+            </div>
+            <p class="lieu">Lycée El Fath, mention Bien</p>
+            <p>Participation aux olympiades régionales de mathématiques et initiation à la logique algorithmique.</p>
+          </article>
+        </section>
+
+        <section>
+          <h2>Projets et travaux pratiques</h2>
+          <div class="filtres no-print">
+            <button type="button" class="actif" data-filtre="Tous">Tous</button>
+            <button type="button" data-filtre="Java">Java</button>
+            <button type="button" data-filtre="Web">Web</button>
+            <button type="button" data-filtre="Réseau">Réseau</button>
+            <button type="button" data-filtre="Git">Git</button>
+          </div>
+          <article class="projet" data-categorie="Java">
+            <h3>Jeu web Pierre Papier Ciseaux</h3>
+            <p>Application en Java, HTML et CSS : le joueur affronte l'ordinateur, avec un serveur web en Java qui gère les règles et le score.</p>
+            <a href="https://github.com/malakelamri/pierre-papier-ciseaux">github.com/malakelamri/pierre-papier-ciseaux</a>
+          </article>
+          <article class="projet" data-categorie="Web">
+            <h3>Portfolio et CV interactif</h3>
+            <p>Page CV responsive en HTML5, CSS3 (Flexbox et Grid) et JavaScript, avec filtrage des projets et copie rapide de l'email.</p>
+          </article>
+          <article class="projet" data-categorie="Réseau">
+            <h3>Simulation LAN et plan d'adressage IPv4</h3>
+            <p>Sous Packet Tracer : découpage en sous-réseaux VLSM, configuration de commutateurs, routage statique et vérification ICMP.</p>
+          </article>
+          <article class="projet" data-categorie="Git">
+            <h3>Travail collaboratif avec Git</h3>
+            <p>Dépôt de groupe avec branches, pull requests, résolution de conflits et rédaction d'un README structuré.</p>
+          </article>
+        </section>
+
+        <section>
+          <h2>Engagement</h2>
+          <article>
+            <div class="ligne">
+              <h3>Membre active, pôle Cybersécurité et Web</h3>
+              <span class="date">2026 – Présent</span>
+            </div>
+            <p class="lieu">Club Informatique EST Nador</p>
+            <p>Ateliers hebdomadaires HTML/CSS, découverte de Linux et défis CTF débutants en équipe.</p>
+          </article>
+        </section>
+      </main>
+
+      <!-- Colonne de droite -->
+      <aside>
+        <section>
+          <h2>Compétences</h2>
+          <h3>Développement web</h3>
+          <p>HTML, CSS, JavaScript</p>
+          <h3>Programmation</h3>
+          <p>Java, algorithmique</p>
+          <h3>Réseaux</h3>
+          <p>Réseaux informatiques, adressage IPv4, Packet Tracer</p>
+          <h3>Données</h3>
+          <p>Bases de données</p>
+          <h3>Outils</h3>
+          <p>Git, GitHub</p>
+        </section>
+
+        <section>
+          <h2>Langues</h2>
+          <h3>Arabe</h3>
+          <p>Langue maternelle</p>
+          <h3>Français</h3>
+          <p>Avancé (B2)</p>
+          <h3>Anglais</h3>
+          <p>Intermédiaire (B1)</p>
+        </section>
+
+        <section>
+          <h2>Centres d'intérêt</h2>
+          <p>CTF cybersécurité, échecs, lecture tech, basket-ball</p>
+        </section>
+      </aside>
+
+    </div>
+  </div>
+</body>
+</html>
